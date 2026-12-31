@@ -7,7 +7,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 3 rozhodnutia, 
 | Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
 |---|---|---|---|---|---|
 | NS SR | [4Sžo/166/2015](NS-SR-4Sžo-166-2015.md) | 4. 10. 2016 | rozsudok | § 33 | [NS-SR-4Sžo-166-2015.md](NS-SR-4Sžo-166-2015.md) |
-| NS SR | [5Sžo/256/2015](NS-SR-5Sžo-256-2015.md) | 19. 10. 2017 | rozsudok | § 33 | [NS-SR-5Sžo-256-2015.md](NS-SR-5Sžo-256-2015.md) |
+| NS SR | [5Sžo/256/2015](NS-SR-5Sžo-256-2015.md) | 19. 10. 2017 | uznesenie | § 33 | [NS-SR-5Sžo-256-2015.md](NS-SR-5Sžo-256-2015.md) |
 | NS SR | [6Asan/1/2018](NS-SR-6Asan-1-2018.md) | 17. 4. 2019 | rozsudok | § 33; § 17 | [NS-SR-6Asan-1-2018.md](NS-SR-6Asan-1-2018.md) |
 
 **Ustanovenia bez judikatúry z miestnych zdrojov (52):** § 1, § 2, § 3, § 4, § 5, § 6, § 6a, § 7, § 8, § 9, § 10, § 10a, § 11, § 11a, § 12, § 13, § 14, § 15, § 16, § 18, § 19, § 20, § 20a, § 21, § 22, § 23, § 24, § 24a, § 24b, § 24c, § 25, § 25a, § 26, § 26a, § 27, § 28, § 29, § 30, § 31, § 32, § 33a, § 34, § 35, § 35a, § 35b, § 36, § 36a, § 36b, § 36c, § 36d, § 37, § 38

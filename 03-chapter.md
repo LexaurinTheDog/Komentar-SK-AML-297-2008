@@ -343,7 +343,7 @@ Paragraf 33 predstavuje jadro sankčného mechanizmu zákona a zavádza stupňov
   >
   > „Podľa kasačného súdu správny orgán v preskúmavanom rozhodnutí vymedzil určite, jasne, zrozumiteľne a nezameniteľne predmet konania vo výroku rozhodnutia o správnom delikte tak, aby sankcionované konanie nebolo zameniteľné s iným konaním v súlade s ust. § 47 ods. 2 správneho poriadku, ako aj so zásadou ne bis in idem.“
   *Poznámka:* Odkaz na správny poriadok, ktorý rozhodnutie uvádza v § 33 ods. 7, obsahuje v aktuálnom znení § 33 ods. 11.
-- *NS SR* [5Sžo/256/2015](https://obcan.justice.sk/content/public/item/00a9cef3-c225-404b-b4af-c285b95a3b3d) — 19. 10. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-256-2015.md)
+- *NS SR* [5Sžo/256/2015](https://obcan.justice.sk/content/public/item/00a9cef3-c225-404b-b4af-c285b95a3b3d) — 19. 10. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžo-256-2015.md)
   > „Zákonodarca v citovanom zákonnom ustanovení pre uloženie pokuty podľa § 33 ods. 1 alebo 2 zákona č. 297/2008 Z.z. ustanovil jednak subjektívnu lehotu (do jedného roka odo dňa, keď porušenie povinnosti finančná spravodajská jednotka zistila) a jednak objektívnu lehotu (do piatich rokov, keď k porušeniu povinnosti došlo).“
   >
   > „Nakoľko posúdenie otázky dodržania subjektívnej a objektívnej lehoty podľa § 33 ods. 4 zákona č. 297/2008 Z.z. má v prejednávanej veci zásadný význam, keď nedodržanie ktorejkoľvek z uvedených lehôt zo strany správnych orgánov by bolo samo o sebe dôvodom na zrušenie žalobou napadnutého rozhodnutia o uložení pokuty [§ 250j ods. 2 písm. e/ OSP], odvolací súd sa v tomto štádiu konania ostatnými námietkami žalobkyne uvedenými v odvolaní nezaoberal.“
